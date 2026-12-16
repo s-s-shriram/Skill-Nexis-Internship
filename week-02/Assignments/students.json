@@ -1,0 +1,22 @@
+
+{
+    "college": "Velammal Institute of Technology",
+    "department": "Artificial Intelligence and Data Science",
+    "students": [
+        {
+            "roll_number": 101,
+            "name": "Arun",
+            "marks": 85
+        },
+        {
+            "roll_number": 102,
+            "name": "Bala",
+            "marks": 92
+        },
+        {
+            "roll_number": 103,
+            "name": "Kumar",
+            "marks": 78
+        }
+    ]
+}
