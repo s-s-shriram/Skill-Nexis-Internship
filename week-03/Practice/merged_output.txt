@@ -1,0 +1,4 @@
+Welcome to Python Programming.
+This is the first file.
+We are learning file handling.
+This is the second file.
